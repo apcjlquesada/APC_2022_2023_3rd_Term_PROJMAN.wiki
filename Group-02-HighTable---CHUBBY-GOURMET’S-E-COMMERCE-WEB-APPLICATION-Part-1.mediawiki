@@ -1,5 +1,5 @@
 =Project Title=
-<h1>SA Hub Web Application</h1>
+<h1>Chubby Gourmet Web Application</h1>
 
 =Project Members=
 ==Project Professor==
@@ -25,7 +25,7 @@
 		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
 	</tr>
 	<tr>
-		<td><p style="text-align:center;">Jose Eugenio L. Quesada</p></td>
+		<td><p style="text-align:center;">Jo Anne M. de la Cuesta</p></td>
 <td><p style="text-align:center;">PROJMAN Adviser</p></td>
 		<td><p style="text-align:center;">joannec@apc.edu.ph</p></td>
 	</tr>
